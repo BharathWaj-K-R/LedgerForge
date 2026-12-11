@@ -1,0 +1,1 @@
+LedgerForge: a production-minded double-entry ledger service. Source, build, and operations documentation are published in this repository.
